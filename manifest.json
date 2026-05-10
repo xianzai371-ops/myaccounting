@@ -2,7 +2,7 @@
   "name": "我的记账本",
   "short_name": "记账本",
   "description": "个人记账本 - 随手记，轻松管",
-  "start_url": "/accounting-app/index.html",
+  "start_url": "/myaccounting/index.html",
   "display": "standalone",
   "background_color": "#F9FAFB",
   "theme_color": "#4F46E5",
